@@ -1,0 +1,55 @@
+Copyright (c) 2026 Shrish Manglik. All rights reserved.
+
+RESTAURANT COMMAND CENTER — PROPRIETARY SOFTWARE LICENSE
+
+Restaurant Command Center ("the Software") is proprietary software. It is licensed,
+not sold.
+
+PERMITTED USE
+
+Subject to a valid trial or paid license activated within the Software, you may
+install and use the Software on machines you own or control, for your own business
+operations.
+
+RESTRICTIONS
+
+You may not:
+
+  1. redistribute, resell, sublicense, rent, or lease the Software or its installers;
+  2. reverse engineer, decompile, or disassemble the Software, except to the extent
+     that applicable law expressly permits despite this limitation;
+  3. remove or alter any proprietary notices; or
+  4. use the Software to build a competing product.
+
+INSTALLERS IN THIS REPOSITORY
+
+This repository hosts installer binaries for public download. Downloading an
+installer does not transfer ownership and does not grant any redistribution right.
+The installers are provided for the convenience of licensees and evaluators.
+
+NO CODE SIGNING
+
+The installers published here are not code-signed. Verify the SHA256 checksum
+published in each release before executing any downloaded file.
+
+NO WARRANTY
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE, AND NONINFRINGEMENT.
+
+LIMITATION OF LIABILITY
+
+IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT
+OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+GOVERNING LAW
+
+This license is governed by the laws of the Province of Ontario and the federal laws
+of Canada applicable therein.
+
+CONTACT
+
+Licensing enquiries:
+https://theagistudio.com/marketplace/software/restaurant-command-center/
